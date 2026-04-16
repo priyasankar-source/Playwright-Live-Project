@@ -17,6 +17,7 @@ test('Verify if user is able to Login', async({page})=>{
     await loginObj.validLogin();
     await expect(loginObj.loggedinUser).toHaveText('Welcome '+data.username); 
     console.log(await(loginObj.loggedinUser).textContent());
+    console.log("user logged in successfully");
 
 })
 
